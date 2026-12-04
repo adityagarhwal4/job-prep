@@ -10,5 +10,74 @@
     90
   ],
   "basis": "Calendar days from first assessed practice. On success advance to the next future offset. On a miss retry later today or tomorrow, then rebuild spacing from that attempt. Save item ID, recall prompt, due date, stage and outcome history.",
-  "items": []
+  "items": [
+    {
+      "id": "java-01-compile-run",
+      "topic_id": "java-01",
+      "first_assessed": "2026-12-04",
+      "due_date": null,
+      "stage": 0,
+      "prompt": "You edit a Java source file after compiling. Explain the build and run steps and what each step consumes.",
+      "outcomes": [],
+      "status": "deferred",
+      "original_due_date": "2026-12-04"
+    },
+    {
+      "id": "count-target-recall",
+      "problem_id": "count-target",
+      "first_assessed": "2026-12-04",
+      "due_date": "2026-12-05",
+      "stage": 1,
+      "prompt": "Explain how to count matching array elements from memory. State what the counter represents partway through and give time and extra space costs.",
+      "outcomes": [
+        {
+          "date": "2026-12-04",
+          "outcome": "passed",
+          "evidence": "Recalled the full array scan, O(n) time, and O(1) extra space. Clarified that the loop index also uses constant space and that the counter describes matches in the visited prefix."
+        }
+      ]
+    },
+    {
+      "id": "hld-profile-request",
+      "first_assessed": "2026-12-04",
+      "due_date": "2026-12-05",
+      "stage": 1,
+      "prompt": "Trace GET /me and explain which part verifies identity and which part supplies the current display name.",
+      "outcomes": [
+        {
+          "date": "2026-12-04",
+          "outcome": "passed",
+          "evidence": "Independently traced the bearer token from the client to the backend, described token verification and identity resolution, then located current profile fields in the database and described returning them to the client."
+        }
+      ]
+    },
+    {
+      "id": "js-block-scope",
+      "first_assessed": "2026-12-04",
+      "due_date": "2026-12-05",
+      "stage": 1,
+      "prompt": "Give a small example that distinguishes declaring a new block variable from assigning an outer variable. Explain both outputs.",
+      "outcomes": [
+        {
+          "date": "2026-12-04",
+          "outcome": "passed after clarification",
+          "evidence": "Explained block shadowing with a new example and correctly explained on follow-up that a bare assignment finds and updates the outer variable. Needed a correction about var scope."
+        }
+      ]
+    },
+    {
+      "id": "devops-local-ports",
+      "first_assessed": "2026-12-04",
+      "due_date": "2026-12-05",
+      "stage": 1,
+      "prompt": "Explain how a client can reach two HTTP servers running on its own computer and what localhost refers to.",
+      "outcomes": [
+        {
+          "date": "2026-12-04",
+          "outcome": "passed",
+          "evidence": "Recalled that a browser can reach different local HTTP servers using localhost with the port each server listens on. Clarified the scope of the different-port rule for the same local address and protocol."
+        }
+      ]
+    }
+  ]
 }

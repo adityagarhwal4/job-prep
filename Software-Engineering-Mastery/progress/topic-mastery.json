@@ -11,8 +11,14 @@
     "java": {
       "java-01": {
         "topic": "Java installation, JDK, JRE, and JVM",
-        "level": 0,
-        "evidence": []
+        "level": 2,
+        "evidence": [
+          {
+            "date": "2026-12-04",
+            "observation": "Independently predicted that java Hello still prints 1 from Hello.class and explained why rerunning javac Hello.java applies the source edit. Verified both outputs locally.",
+            "scope": "Compile and run behavior. JDK, JRE and JVM roles await assessment."
+          }
+        ]
       },
       "java-02": {
         "topic": "Java vs JavaScript",
@@ -128,8 +134,24 @@
     "dsa": {
       "dsa-01": {
         "topic": "Time and space complexity",
-        "level": 0,
-        "evidence": []
+        "level": 3,
+        "evidence": [
+          {
+            "date": "2026-12-04",
+            "observation": "Correctly identified O(n) time because the loop visits each element once. Asked for an introduction to time and space complexity. Independent explanation of extra space is pending.",
+            "scope": "Linear time for a single array scan."
+          },
+          {
+            "date": "2026-12-04",
+            "observation": "Identified O(n) time from visiting each entry once. After an explanation of extra space, correctly explained that a larger array requires no additional counters or loop indices.",
+            "scope": "Single array scan. Extra space explanation followed instruction."
+          },
+          {
+            "date": "2026-12-04",
+            "observation": "Recalled the full array scan, O(n) time, and O(1) extra space. Clarified that the loop index also uses constant space and that the counter describes matches in the visited prefix.",
+            "scope": "Time and extra space for an array scan."
+          }
+        ]
       },
       "dsa-02": {
         "topic": "Mathematical fundamentals",
@@ -138,8 +160,14 @@
       },
       "dsa-03": {
         "topic": "Arrays and strings",
-        "level": 0,
-        "evidence": []
+        "level": 2,
+        "evidence": [
+          {
+            "date": "2026-12-04",
+            "observation": "Independently implemented an indexed array scan in JavaScript. Passed repeated matches, no matches, empty array, all match, and last-entry match checks.",
+            "scope": "Basic array traversal and conditional counting. Broader array and string skills await assessment."
+          }
+        ]
       },
       "dsa-04": {
         "topic": "Hashing",
@@ -462,8 +490,19 @@
     "hld": {
       "hld-01": {
         "topic": "Client-server architecture",
-        "level": 0,
-        "evidence": []
+        "level": 3,
+        "evidence": [
+          {
+            "date": "2026-12-04",
+            "observation": "After feedback, explained that the backend identifies the user, then reads current profile fields from the database. Clarified that a stable internal ID is preferable and that freshness assumes the read sees the latest committed write.",
+            "scope": "Single authenticated profile request."
+          },
+          {
+            "date": "2026-12-04",
+            "observation": "Independently traced the bearer token from the client to the backend, described token verification and identity resolution, then located current profile fields in the database and described returning them to the client.",
+            "scope": "Authenticated profile request."
+          }
+        ]
       },
       "hld-02": {
         "topic": "DNS, TCP/IP, UDP, HTTP, HTTPS, TLS",
@@ -724,8 +763,19 @@
       },
       "javascript-typescript-02": {
         "topic": "Scope and hoisting",
-        "level": 0,
-        "evidence": []
+        "level": 2,
+        "evidence": [
+          {
+            "date": "2026-12-04",
+            "observation": "Correctly predicted both outputs for block shadowing and for assignment to the outer variable. The learner gave the outputs. The coach supplied the explanation, so independent explanation remains to be assessed.",
+            "scope": "Block scope and assignment only."
+          },
+          {
+            "date": "2026-12-04",
+            "observation": "Explained block shadowing with a new example and correctly explained on follow-up that a bare assignment finds and updates the outer variable. Needed a correction about var scope.",
+            "scope": "Block declarations and assignment. Function scope of var and hoisting await independent recall."
+          }
+        ]
       },
       "javascript-typescript-03": {
         "topic": "Closures",
@@ -1312,8 +1362,19 @@
       },
       "devops-cloud-03": {
         "topic": "Processes, threads and ports",
-        "level": 0,
-        "evidence": []
+        "level": 2,
+        "evidence": [
+          {
+            "date": "2026-12-04",
+            "observation": "Independently explained that both local servers run on the same computer and that the port number distinguishes where each listens.",
+            "scope": "Localhost and listening port. Process and thread distinctions await assessment."
+          },
+          {
+            "date": "2026-12-04",
+            "observation": "Recalled that a browser can reach different local HTTP servers using localhost with the port each server listens on. Clarified the scope of the different-port rule for the same local address and protocol.",
+            "scope": "Local HTTP listeners. Process and thread concepts remain unassessed."
+          }
+        ]
       },
       "devops-cloud-04": {
         "topic": "Shell scripting",

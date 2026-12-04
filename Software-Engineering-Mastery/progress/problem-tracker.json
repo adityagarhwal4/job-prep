@@ -1,3 +1,16 @@
 {
-  "problems": []
+  "problems": [
+    {
+      "id": "count-target",
+      "title": "Count target occurrences",
+      "date": "2026-12-04",
+      "language": "JavaScript",
+      "difficulty": "easy",
+      "status": "solved independently",
+      "approach_evidence": "Independently proposed one loop, a counter initialized to zero, and an increment for every element equal to the target.",
+      "submission": "../dsa/01countOccurrences.js",
+      "test_evidence": "Independently implemented an indexed array scan in JavaScript. Passed repeated matches, no matches, empty array, all match, and last-entry match checks.",
+      "complexity_evidence": "Identified O(n) time from visiting each entry once. After an explanation of extra space, correctly explained that a larger array requires no additional counters or loop indices."
+    }
+  ]
 }

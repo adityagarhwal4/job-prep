@@ -3,18 +3,21 @@
   "date": "2026-12-04",
   "learning_day": 1,
   "phase": "Foundations",
-  "status": "awaiting learner prediction",
-  "activity": "Compile/run and count matching values in a Java array",
+  "status": "day complete",
+  "activity": null,
   "planned_minutes": 180,
   "reported_minutes": null,
-  "completed_activities": [],
-  "remaining": [
-    "Compile/run and count matching values in a Java array",
+  "completed_activities": [
+    "Java compile-and-run prediction",
+    "Count matching values in a JavaScript array",
     "Trace a mobile profile request",
     "Predict JavaScript scope and explain the result",
     "Relate a local server process to a port",
-    "Recall today\u2019s concepts",
+    "Recall today’s concepts",
     "Record baseline evidence and resume point"
   ],
-  "pending_question": "Hello.java printed 1 when compiled and run. Change the source to print 2 and save. Predict what java Hello prints before recompiling, and explain which file it uses."
+  "remaining": [],
+  "pending_question": null,
+  "practice_language": "JavaScript",
+  "next_session_start": "At Day 2, load any due reviews and then start JavaScript types, conditions, and boundary cases."
 }

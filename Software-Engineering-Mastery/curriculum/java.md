@@ -1,5 +1,7 @@
 # Java Programming
 
+Deferred until the learner chooses to resume this track.
+
 Compile a small class, trace a method, choose a collection, then explain a concurrent update.
 
 Teach Java from absolute beginner to advanced interview level.
@@ -30,6 +32,6 @@ Cover:
 - [ ] Synchronization and thread safety
 - [ ] Java debugging, testing, Maven, and Gradle
 
-Teach Java concepts alongside DSA and LLD whenever possible instead of treating Java as a completely separate course.
+When resumed, revisit familiar DSA and LLD concepts in Java.
 
 Use JavaScript comparisons whenever they help me understand Java more easily.

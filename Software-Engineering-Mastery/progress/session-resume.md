@@ -1,5 +1,7 @@
-# Day 1 · Java baseline
+# Day 1 complete
 
-Hello.java printed 1 when compiled and run. Change the source to print 2 and save. Predict what java Hello prints before recompiling, and explain which file it uses.
+One JavaScript DSA problem solved independently. Explained linear time and constant extra space, independently retraced the authenticated profile request, and correctly explained how to reach local HTTP servers. Block shadowing and assignment were understood after clarification. Revisit the function scope of var.
 
-Await the prediction and reasoning. Then test it, recompile and compare. Record evidence, schedule recall, then move to the array counting exercise within the same block. Actual study time unknown.
+At Day 2, load any due reviews and then start JavaScript types, conditions, and boundary cases.
+
+Four recalls next due 2026-12-05. Day 1 study duration remains unreported.

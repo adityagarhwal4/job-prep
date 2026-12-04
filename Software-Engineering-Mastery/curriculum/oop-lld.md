@@ -1,8 +1,8 @@
 # Object-Oriented Programming and Low-Level Design
 
-Model a borrowing rule, implement it in Java, then adapt the model to a second borrowing policy.
+Model a borrowing rule, implement it in JavaScript, then adapt the model to a second borrowing policy.
 
-Teach from beginner to advanced interview level using Java.
+Teach from beginner to advanced interview level using JavaScript.
 
 Cover:
 
