@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "learning_day": 1,
+  "phase": "Foundations",
+  "status": "awaiting learner prediction",
+  "activity": "Compile/run and count matching values in a Java array",
+  "planned_minutes": 180,
+  "reported_minutes": null,
+  "completed_activities": [],
+  "remaining": [
+    "Compile/run and count matching values in a Java array",
+    "Trace a mobile profile request",
+    "Predict JavaScript scope and explain the result",
+    "Relate a local server process to a port",
+    "Recall today\u2019s concepts",
+    "Record baseline evidence and resume point"
+  ],
+  "pending_question": "Hello.java printed 1 when compiled and run. Change the source to print 2 and save. Predict what java Hello prints before recompiling, and explain which file it uses."
+}

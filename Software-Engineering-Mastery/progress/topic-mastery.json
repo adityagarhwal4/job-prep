@@ -1,0 +1,1739 @@
+{
+  "scale": [
+    "Not started",
+    "Introduced",
+    "Basic understanding",
+    "Can explain independently",
+    "Can apply independently",
+    "Interview-ready and retained"
+  ],
+  "tracks": {
+    "java": {
+      "java-01": {
+        "topic": "Java installation, JDK, JRE, and JVM",
+        "level": 0,
+        "evidence": []
+      },
+      "java-02": {
+        "topic": "Java vs JavaScript",
+        "level": 0,
+        "evidence": []
+      },
+      "java-03": {
+        "topic": "Variables, data types, operators",
+        "level": 0,
+        "evidence": []
+      },
+      "java-04": {
+        "topic": "Conditions, loops, and methods",
+        "level": 0,
+        "evidence": []
+      },
+      "java-05": {
+        "topic": "Arrays and strings",
+        "level": 0,
+        "evidence": []
+      },
+      "java-06": {
+        "topic": "Classes and objects",
+        "level": 0,
+        "evidence": []
+      },
+      "java-07": {
+        "topic": "Constructors",
+        "level": 0,
+        "evidence": []
+      },
+      "java-08": {
+        "topic": "Static and final keywords",
+        "level": 0,
+        "evidence": []
+      },
+      "java-09": {
+        "topic": "Access modifiers",
+        "level": 0,
+        "evidence": []
+      },
+      "java-10": {
+        "topic": "Interfaces and abstract classes",
+        "level": 0,
+        "evidence": []
+      },
+      "java-11": {
+        "topic": "Exception handling",
+        "level": 0,
+        "evidence": []
+      },
+      "java-12": {
+        "topic": "Generics",
+        "level": 0,
+        "evidence": []
+      },
+      "java-13": {
+        "topic": "Collections Framework",
+        "level": 0,
+        "evidence": []
+      },
+      "java-14": {
+        "topic": "ArrayList, HashMap, HashSet, Stack, Queue, Deque, PriorityQueue and TreeMap",
+        "level": 0,
+        "evidence": []
+      },
+      "java-15": {
+        "topic": "Comparable and Comparator",
+        "level": 0,
+        "evidence": []
+      },
+      "java-16": {
+        "topic": "Lambda expressions",
+        "level": 0,
+        "evidence": []
+      },
+      "java-17": {
+        "topic": "Stream API",
+        "level": 0,
+        "evidence": []
+      },
+      "java-18": {
+        "topic": "JVM internals",
+        "level": 0,
+        "evidence": []
+      },
+      "java-19": {
+        "topic": "Stack and heap memory",
+        "level": 0,
+        "evidence": []
+      },
+      "java-20": {
+        "topic": "Garbage collection",
+        "level": 0,
+        "evidence": []
+      },
+      "java-21": {
+        "topic": "Multithreading and concurrency",
+        "level": 0,
+        "evidence": []
+      },
+      "java-22": {
+        "topic": "Synchronization and thread safety",
+        "level": 0,
+        "evidence": []
+      },
+      "java-23": {
+        "topic": "Java debugging, testing, Maven, and Gradle",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "dsa": {
+      "dsa-01": {
+        "topic": "Time and space complexity",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-02": {
+        "topic": "Mathematical fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-03": {
+        "topic": "Arrays and strings",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-04": {
+        "topic": "Hashing",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-05": {
+        "topic": "Sorting algorithms",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-06": {
+        "topic": "Binary search",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-07": {
+        "topic": "Two pointers",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-08": {
+        "topic": "Sliding window",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-09": {
+        "topic": "Prefix sums",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-10": {
+        "topic": "Linked lists",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-11": {
+        "topic": "Stacks and queues",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-12": {
+        "topic": "Recursion",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-13": {
+        "topic": "Backtracking",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-14": {
+        "topic": "Trees and binary search trees",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-15": {
+        "topic": "Heaps and priority queues",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-16": {
+        "topic": "Tries",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-17": {
+        "topic": "Graphs",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-18": {
+        "topic": "BFS and DFS",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-19": {
+        "topic": "Topological sorting",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-20": {
+        "topic": "Union Find / Disjoint Set Union",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-21": {
+        "topic": "Shortest path algorithms",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-22": {
+        "topic": "Minimum spanning trees",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-23": {
+        "topic": "Greedy algorithms",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-24": {
+        "topic": "Dynamic programming",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-25": {
+        "topic": "Bit manipulation",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-26": {
+        "topic": "Monotonic stacks and queues",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-27": {
+        "topic": "Intervals",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-28": {
+        "topic": "Segment trees and Fenwick trees",
+        "level": 0,
+        "evidence": []
+      },
+      "dsa-29": {
+        "topic": "Advanced problem-solving patterns",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "oop-lld": {
+      "oop-lld-01": {
+        "topic": "Classes and objects",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-02": {
+        "topic": "Encapsulation",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-03": {
+        "topic": "Inheritance",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-04": {
+        "topic": "Abstraction",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-05": {
+        "topic": "Polymorphism",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-06": {
+        "topic": "Composition and aggregation",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-07": {
+        "topic": "Association",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-08": {
+        "topic": "Interfaces",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-09": {
+        "topic": "SOLID principles",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-10": {
+        "topic": "DRY, KISS, and YAGNI",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-11": {
+        "topic": "Coupling and cohesion",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-12": {
+        "topic": "UML and class diagrams",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-13": {
+        "topic": "Creational design patterns",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-14": {
+        "topic": "Structural design patterns",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-15": {
+        "topic": "Behavioral design patterns",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-16": {
+        "topic": "Dependency injection",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-17": {
+        "topic": "Extensible and maintainable architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-18": {
+        "topic": "Exception handling",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-19": {
+        "topic": "Thread-safe design",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-20": {
+        "topic": "Unit testing",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-21": {
+        "topic": "Machine coding interviews",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-22": {
+        "topic": "Parking lot",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-23": {
+        "topic": "Library management system",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-24": {
+        "topic": "Elevator system",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-25": {
+        "topic": "ATM",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-26": {
+        "topic": "Vending machine",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-27": {
+        "topic": "Tic Tac Toe",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-28": {
+        "topic": "Chess",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-29": {
+        "topic": "Splitwise",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-30": {
+        "topic": "LRU and TTL cache",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-31": {
+        "topic": "Rate limiter",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-32": {
+        "topic": "Logging framework",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-33": {
+        "topic": "Notification system",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-34": {
+        "topic": "Movie ticket booking system",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-35": {
+        "topic": "Inventory management system",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-36": {
+        "topic": "Food delivery system",
+        "level": 0,
+        "evidence": []
+      },
+      "oop-lld-37": {
+        "topic": "Payment system",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "hld": {
+      "hld-01": {
+        "topic": "Client-server architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-02": {
+        "topic": "DNS, TCP/IP, UDP, HTTP, HTTPS, TLS",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-03": {
+        "topic": "REST, GraphQL, gRPC, WebSockets",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-04": {
+        "topic": "Proxies and reverse proxies",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-05": {
+        "topic": "Load balancers",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-06": {
+        "topic": "Vertical and horizontal scaling",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-07": {
+        "topic": "Stateless and stateful services",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-08": {
+        "topic": "SQL and NoSQL databases",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-09": {
+        "topic": "Database indexing",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-10": {
+        "topic": "Transactions and ACID properties",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-11": {
+        "topic": "Isolation levels",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-12": {
+        "topic": "Replication",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-13": {
+        "topic": "Partitioning and sharding",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-14": {
+        "topic": "CAP theorem",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-15": {
+        "topic": "Consistency models",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-16": {
+        "topic": "Distributed systems",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-17": {
+        "topic": "Redis and caching strategies",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-18": {
+        "topic": "CDN",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-19": {
+        "topic": "Message queues",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-20": {
+        "topic": "Kafka and event-driven architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-21": {
+        "topic": "Microservices and monoliths",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-22": {
+        "topic": "API gateways",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-23": {
+        "topic": "Service discovery",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-24": {
+        "topic": "Rate limiting",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-25": {
+        "topic": "Idempotency",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-26": {
+        "topic": "Distributed locks",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-27": {
+        "topic": "Retries and exponential backoff",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-28": {
+        "topic": "Circuit breakers",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-29": {
+        "topic": "Eventual consistency",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-30": {
+        "topic": "Fault tolerance",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-31": {
+        "topic": "High availability",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-32": {
+        "topic": "Disaster recovery",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-33": {
+        "topic": "Observability",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-34": {
+        "topic": "Security",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-35": {
+        "topic": "Capacity estimation",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-36": {
+        "topic": "System design trade-offs",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-37": {
+        "topic": "URL shortener",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-38": {
+        "topic": "WhatsApp",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-39": {
+        "topic": "Instagram",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-40": {
+        "topic": "YouTube",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-41": {
+        "topic": "Netflix",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-42": {
+        "topic": "Uber",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-43": {
+        "topic": "E-commerce platform",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-44": {
+        "topic": "Payment gateway",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-45": {
+        "topic": "Notification service",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-46": {
+        "topic": "Ticket booking platform",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-47": {
+        "topic": "Distributed cache",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-48": {
+        "topic": "File storage platform",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-49": {
+        "topic": "Search engine",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-50": {
+        "topic": "Real-time collaborative application",
+        "level": 0,
+        "evidence": []
+      },
+      "hld-51": {
+        "topic": "AI chatbot and RAG platform",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "javascript-typescript": {
+      "javascript-typescript-01": {
+        "topic": "JavaScript execution context",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-02": {
+        "topic": "Scope and hoisting",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-03": {
+        "topic": "Closures",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-04": {
+        "topic": "Prototype and inheritance",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-05": {
+        "topic": "This keyword",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-06": {
+        "topic": "Event loop",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-07": {
+        "topic": "Call stack",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-08": {
+        "topic": "Microtasks and macrotasks",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-09": {
+        "topic": "Promises",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-10": {
+        "topic": "Async/await",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-11": {
+        "topic": "Currying",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-12": {
+        "topic": "Debouncing and throttling",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-13": {
+        "topic": "Polyfills",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-14": {
+        "topic": "Memory management",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-15": {
+        "topic": "TypeScript fundamentals and advanced types",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-16": {
+        "topic": "Browser internals",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-17": {
+        "topic": "DOM and Virtual DOM",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-18": {
+        "topic": "Browser rendering lifecycle",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-19": {
+        "topic": "Browser storage",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-20": {
+        "topic": "Cookies",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-21": {
+        "topic": "CORS",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-22": {
+        "topic": "Authentication",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-23": {
+        "topic": "XSS, CSRF, CSP, and common vulnerabilities",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-24": {
+        "topic": "Web accessibility",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-25": {
+        "topic": "Browser and network performance",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-26": {
+        "topic": "Core Web Vitals",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-27": {
+        "topic": "Frontend testing",
+        "level": 0,
+        "evidence": []
+      },
+      "javascript-typescript-28": {
+        "topic": "Frontend system design",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "react": {
+      "react-01": {
+        "topic": "React fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "react-02": {
+        "topic": "JSX",
+        "level": 0,
+        "evidence": []
+      },
+      "react-03": {
+        "topic": "Components, props, and state",
+        "level": 0,
+        "evidence": []
+      },
+      "react-04": {
+        "topic": "React hooks",
+        "level": 0,
+        "evidence": []
+      },
+      "react-05": {
+        "topic": "Reconciliation",
+        "level": 0,
+        "evidence": []
+      },
+      "react-06": {
+        "topic": "React Fiber",
+        "level": 0,
+        "evidence": []
+      },
+      "react-07": {
+        "topic": "Rendering and re-rendering",
+        "level": 0,
+        "evidence": []
+      },
+      "react-08": {
+        "topic": "Component lifecycle",
+        "level": 0,
+        "evidence": []
+      },
+      "react-09": {
+        "topic": "Context API",
+        "level": 0,
+        "evidence": []
+      },
+      "react-10": {
+        "topic": "Redux and other state management solutions",
+        "level": 0,
+        "evidence": []
+      },
+      "react-11": {
+        "topic": "Server state management",
+        "level": 0,
+        "evidence": []
+      },
+      "react-12": {
+        "topic": "Memoization",
+        "level": 0,
+        "evidence": []
+      },
+      "react-13": {
+        "topic": "Performance optimization",
+        "level": 0,
+        "evidence": []
+      },
+      "react-14": {
+        "topic": "Suspense",
+        "level": 0,
+        "evidence": []
+      },
+      "react-15": {
+        "topic": "Error boundaries",
+        "level": 0,
+        "evidence": []
+      },
+      "react-16": {
+        "topic": "Code splitting",
+        "level": 0,
+        "evidence": []
+      },
+      "react-17": {
+        "topic": "Lazy loading",
+        "level": 0,
+        "evidence": []
+      },
+      "react-18": {
+        "topic": "SSR, CSR, and SSG",
+        "level": 0,
+        "evidence": []
+      },
+      "react-19": {
+        "topic": "Next.js fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "react-20": {
+        "topic": "React architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "react-21": {
+        "topic": "Design systems",
+        "level": 0,
+        "evidence": []
+      },
+      "react-22": {
+        "topic": "Frontend scalability",
+        "level": 0,
+        "evidence": []
+      },
+      "react-23": {
+        "topic": "Testing",
+        "level": 0,
+        "evidence": []
+      },
+      "react-24": {
+        "topic": "Modern React features",
+        "level": 0,
+        "evidence": []
+      },
+      "react-25": {
+        "topic": "Frontend machine coding",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "mern-backend": {
+      "mern-backend-01": {
+        "topic": "Node.js internals",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-02": {
+        "topic": "V8 engine",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-03": {
+        "topic": "Libuv",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-04": {
+        "topic": "Node.js event loop",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-05": {
+        "topic": "Worker threads",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-06": {
+        "topic": "Clustering",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-07": {
+        "topic": "Streams and buffers",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-08": {
+        "topic": "Express.js",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-09": {
+        "topic": "Middleware",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-10": {
+        "topic": "REST API design",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-11": {
+        "topic": "Authentication and authorization",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-12": {
+        "topic": "JWT, OAuth and sessions",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-13": {
+        "topic": "MongoDB internals",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-14": {
+        "topic": "Schema design",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-15": {
+        "topic": "Aggregation pipelines",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-16": {
+        "topic": "Indexing",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-17": {
+        "topic": "Transactions",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-18": {
+        "topic": "Replication and sharding",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-19": {
+        "topic": "SQL and PostgreSQL fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-20": {
+        "topic": "Redis",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-21": {
+        "topic": "WebSockets",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-22": {
+        "topic": "Background jobs",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-23": {
+        "topic": "Message queues",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-24": {
+        "topic": "Backend architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-25": {
+        "topic": "API security",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-26": {
+        "topic": "Logging and monitoring",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-27": {
+        "topic": "Error handling",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-28": {
+        "topic": "Testing",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-29": {
+        "topic": "Performance optimization",
+        "level": 0,
+        "evidence": []
+      },
+      "mern-backend-30": {
+        "topic": "Scalability",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "react-native": {
+      "react-native-01": {
+        "topic": "React Native fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-02": {
+        "topic": "React Native architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-03": {
+        "topic": "Legacy Bridge architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-04": {
+        "topic": "JSI",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-05": {
+        "topic": "Fabric",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-06": {
+        "topic": "TurboModules",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-07": {
+        "topic": "Hermes",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-08": {
+        "topic": "JavaScript and native thread interactions",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-09": {
+        "topic": "Rendering lifecycle",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-10": {
+        "topic": "Native modules",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-11": {
+        "topic": "Navigation",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-12": {
+        "topic": "State management",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-13": {
+        "topic": "Deep linking",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-14": {
+        "topic": "Push notifications",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-15": {
+        "topic": "Offline-first architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-16": {
+        "topic": "Local storage",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-17": {
+        "topic": "API integration",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-18": {
+        "topic": "Background tasks",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-19": {
+        "topic": "Permissions",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-20": {
+        "topic": "Animations",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-21": {
+        "topic": "FlatList optimization",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-22": {
+        "topic": "Memory leaks",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-23": {
+        "topic": "Application performance",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-24": {
+        "topic": "Mobile security",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-25": {
+        "topic": "Android and iOS build systems",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-26": {
+        "topic": "App signing and provisioning",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-27": {
+        "topic": "App Store and Play Store deployment",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-28": {
+        "topic": "OTA updates",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-29": {
+        "topic": "Crash reporting",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-30": {
+        "topic": "Mobile CI/CD",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-31": {
+        "topic": "Mobile system design",
+        "level": 0,
+        "evidence": []
+      },
+      "react-native-32": {
+        "topic": "Expo and bare React Native workflows",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "devops-cloud": {
+      "devops-cloud-01": {
+        "topic": "Linux fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-02": {
+        "topic": "Terminal commands",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-03": {
+        "topic": "Processes, threads and ports",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-04": {
+        "topic": "Shell scripting",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-05": {
+        "topic": "Git and GitHub",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-06": {
+        "topic": "Branching and Git workflows",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-07": {
+        "topic": "SSH",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-08": {
+        "topic": "Environment variables",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-09": {
+        "topic": "Networking fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-10": {
+        "topic": "Domain names and DNS",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-11": {
+        "topic": "HTTPS and SSL certificates",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-12": {
+        "topic": "Nginx",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-13": {
+        "topic": "Application deployment",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-14": {
+        "topic": "Virtual machines",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-15": {
+        "topic": "Docker",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-16": {
+        "topic": "Dockerfiles",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-17": {
+        "topic": "Docker Compose",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-18": {
+        "topic": "Container registries",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-19": {
+        "topic": "CI/CD",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-20": {
+        "topic": "GitHub Actions",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-21": {
+        "topic": "Kubernetes fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-22": {
+        "topic": "Pods, services and deployments",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-23": {
+        "topic": "Kubernetes networking and scaling",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-24": {
+        "topic": "AWS fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-25": {
+        "topic": "IAM, EC2, S3, RDS, Lambda, VPC, CloudFront, ECS and EKS",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-26": {
+        "topic": "Infrastructure as Code",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-27": {
+        "topic": "Terraform fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-28": {
+        "topic": "Secrets management",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-29": {
+        "topic": "Monitoring",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-30": {
+        "topic": "Prometheus and Grafana",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-31": {
+        "topic": "Logging and tracing",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-32": {
+        "topic": "OpenTelemetry",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-33": {
+        "topic": "Health checks",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-34": {
+        "topic": "Rolling deployments",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-35": {
+        "topic": "Blue-green deployments",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-36": {
+        "topic": "Canary releases",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-37": {
+        "topic": "Production incident management",
+        "level": 0,
+        "evidence": []
+      },
+      "devops-cloud-38": {
+        "topic": "Cloud cost optimization",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "ai-engineering": {
+      "ai-engineering-01": {
+        "topic": "Python fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-02": {
+        "topic": "Artificial intelligence vs machine learning vs deep learning",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-03": {
+        "topic": "Machine learning fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-04": {
+        "topic": "Neural networks",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-05": {
+        "topic": "Transformers",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-06": {
+        "topic": "Large language models",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-07": {
+        "topic": "Tokens and tokenization",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-08": {
+        "topic": "Context windows",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-09": {
+        "topic": "Inference and training",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-10": {
+        "topic": "Prompt engineering",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-11": {
+        "topic": "Structured outputs",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-12": {
+        "topic": "Function calling and tool calling",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-13": {
+        "topic": "Embeddings",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-14": {
+        "topic": "Semantic search",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-15": {
+        "topic": "Vector databases",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-16": {
+        "topic": "Chunking",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-17": {
+        "topic": "Retrieval-Augmented Generation (RAG)",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-18": {
+        "topic": "Hybrid search",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-19": {
+        "topic": "Reranking",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-20": {
+        "topic": "AI agents",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-21": {
+        "topic": "Agent workflows",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-22": {
+        "topic": "Agent memory",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-23": {
+        "topic": "Multi-agent systems",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-24": {
+        "topic": "Model Context Protocol (MCP)",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-25": {
+        "topic": "Agent frameworks",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-26": {
+        "topic": "Human-in-the-loop workflows",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-27": {
+        "topic": "AI evaluations",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-28": {
+        "topic": "Hallucination handling",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-29": {
+        "topic": "Prompt injection",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-30": {
+        "topic": "AI security",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-31": {
+        "topic": "Observability",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-32": {
+        "topic": "Latency and cost optimization",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-33": {
+        "topic": "Fine-tuning fundamentals",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-34": {
+        "topic": "AI application deployment",
+        "level": 0,
+        "evidence": []
+      },
+      "ai-engineering-35": {
+        "topic": "AI system design",
+        "level": 0,
+        "evidence": []
+      }
+    },
+    "core-cs-interviews": {
+      "core-cs-interviews-01": {
+        "topic": "Operating systems",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-02": {
+        "topic": "Networking",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-03": {
+        "topic": "DBMS",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-04": {
+        "topic": "Concurrency",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-05": {
+        "topic": "Distributed computing",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-06": {
+        "topic": "Security",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-07": {
+        "topic": "Testing",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-08": {
+        "topic": "Software architecture",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-09": {
+        "topic": "Debugging",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-10": {
+        "topic": "Behavioral interviews",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-11": {
+        "topic": "Resume discussions",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-12": {
+        "topic": "Project deep dives",
+        "level": 0,
+        "evidence": []
+      },
+      "core-cs-interviews-13": {
+        "topic": "Engineering leadership",
+        "level": 0,
+        "evidence": []
+      }
+    }
+  }
+}
